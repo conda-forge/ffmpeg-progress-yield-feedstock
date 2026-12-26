@@ -12,7 +12,7 @@ source:
 build:
   noarch: python
   number: 0
-  script: {{ PYTHON }} -m pip install . -vv
+  script: {{ PYTHON }} -m pip install . --no-deps --no-build-isolation -vv
   entry_points:
     - ffmpeg-progress-yield = ffmpeg_progress_yield.__main__:main
 
@@ -20,7 +20,7 @@ requirements:
   host:
     - python {{ python_min }}
     - pip
-    - uv-build >=0.8.14
+    - uv-build >=0.8.14,<1.0.0
   run:
     - python >={{ python_min }}
     - tqdm >=4.38.0
@@ -43,7 +43,7 @@ about:
   summary: Run an ffmpeg command with progress
   description: |
     Run an ffmpeg command with progress.
-    An external installation of ffmpeg is reuqired.
+    An external installation of ffmpeg is required.
   doc_url: https://github.com/slhck/ffmpeg-progress-yield/blob/master/README.md
   dev_url: https://github.com/slhck/ffmpeg-progress-yield/
 
