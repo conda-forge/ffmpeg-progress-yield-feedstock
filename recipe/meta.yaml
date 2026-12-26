@@ -1,5 +1,5 @@
 {% set name = "ffmpeg-progress-yield" %}
-{% set version = "1.1.4" %}
+{% set version = "1.1.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,12 +7,12 @@ package:
 
 source:
   url: https://github.com/slhck/ffmpeg-progress-yield/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 87532bd045c10e13d65869dc197514d7c175eb52778c9fb7ee9bfb3899c1c3f5
+  sha256: 7c0f1d0030fce2b89917378e4078d3f5637bb37972fa62a3d841e2e2d5863de0
 
 build:
   noarch: python
   number: 0
-  script: {{ PYTHON }} -m pip install . -vv
+  script: {{ PYTHON }} -m pip install . --no-deps --no-build-isolation -vv
   entry_points:
     - ffmpeg-progress-yield = ffmpeg_progress_yield.__main__:main
 
@@ -20,7 +20,7 @@ requirements:
   host:
     - python {{ python_min }}
     - pip
-    - uv-build >=0.8.14
+    - uv-build >=0.8.14,<1.0.0
   run:
     - python >={{ python_min }}
     - tqdm >=4.38.0
@@ -43,7 +43,7 @@ about:
   summary: Run an ffmpeg command with progress
   description: |
     Run an ffmpeg command with progress.
-    An external installation of ffmpeg is reuqired.
+    An external installation of ffmpeg is required.
   doc_url: https://github.com/slhck/ffmpeg-progress-yield/blob/master/README.md
   dev_url: https://github.com/slhck/ffmpeg-progress-yield/
 
