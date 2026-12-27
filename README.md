@@ -14,7 +14,7 @@ Development: https://github.com/slhck/ffmpeg-progress-yield/
 Documentation: https://github.com/slhck/ffmpeg-progress-yield/blob/master/README.md
 
 Run an ffmpeg command with progress.
-An external installation of ffmpeg is reuqired.
+An external installation of ffmpeg is required.
 
 
 Current build status
