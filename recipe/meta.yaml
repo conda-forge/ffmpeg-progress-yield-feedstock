@@ -1,5 +1,5 @@
 {% set name = "ffmpeg-progress-yield" %}
-{% set version = "1.1.7" %}
+{% set version = "1.1.8" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/slhck/ffmpeg-progress-yield/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: cd0fb04ef7901c7ff113e067f474bd985a20666cd71023141242e6d9969d1cd2
+  sha256: 88039335e161a84b8d4b541e2318098c7faa89bd6f9c8e9628a67a093b35b657
 
 build:
   noarch: python
